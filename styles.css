@@ -1,0 +1,92 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f5f5f5;
+  color: #333;
+  line-height: 1.6;
+}
+header {
+  background: #111827;
+  color: #fff;
+  padding: 60px 20px;
+  text-align: center;
+}
+header h1 {
+  margin-bottom: 10px;
+  font-size: 2.5rem;
+}
+header p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0 0 0;
+}
+nav ul li {
+  display: inline;
+  margin: 0 15px;
+}
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+nav ul li a:hover {
+  text-decoration: underline;
+}
+section {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+h2 {
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+.card {
+  background: #fff;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+.projects a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: bold;
+}
+.projects a:hover {
+  text-decoration: underline;
+}
+footer {
+  text-align: center;
+  padding: 30px 20px;
+  background: #111827;
+  color: #fff;
+  margin-top: 60px;
+}
+form label {
+  display: block;
+  margin-bottom: 5px;
+}
+form input, form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+form button {
+  background: #2563eb;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+form button:hover {
+  background: #1d4ed8;
+}
